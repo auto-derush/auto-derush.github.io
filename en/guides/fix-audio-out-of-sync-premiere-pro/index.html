@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audio Out of Sync in Premiere Pro: How to Fix It Fast | Auto-dérush</title>
+<meta name="description" content="Audio out of sync with the video in Premiere Pro? Find the cause, nudge the sound frame by frame, and stop the drift from coming back.">
+<link rel="canonical" href="https://auto-derush.github.io/en/guides/fix-audio-out-of-sync-premiere-pro/">
+<link rel="alternate" hreflang="fr" href="https://auto-derush.github.io/guides/corriger-decalage-son-image-premiere-pro/">
+<link rel="alternate" hreflang="en" href="https://auto-derush.github.io/en/guides/fix-audio-out-of-sync-premiere-pro/">
+<link rel="alternate" hreflang="x-default" href="https://auto-derush.github.io/en/guides/fix-audio-out-of-sync-premiere-pro/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Audio Out of Sync in Premiere Pro: How to Fix It Fast | Auto-dérush">
+<meta property="og:description" content="Audio out of sync with the video in Premiere Pro? Find the cause, nudge the sound frame by frame, and stop the drift from coming back.">
+<meta property="og:url" content="https://auto-derush.github.io/en/guides/fix-audio-out-of-sync-premiere-pro/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/guides.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Audio Out of Sync in Premiere Pro: How to Fix It Fast","description":"Audio out of sync with the video in Premiere Pro? Find the cause, nudge the sound frame by frame, and stop the drift from coming back.","inLanguage":"en","author":{"@type":"Organization","name":"Auto-dérush","url":"https://auto-derush.github.io"},"datePublished":"2026-11-23","mainEntityOfPage":"https://auto-derush.github.io/en/guides/fix-audio-out-of-sync-premiere-pro/"}</script>
+<script data-goatcounter="https://autoderush.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="wrap"><header>
+  <a class="logo" href="/?lang=en">Auto-<span>dérush</span></a>
+  <nav><a href="/en/guides/">Guides</a><a class="lang" href="/guides/corriger-decalage-son-image-premiere-pro/">Français</a><a class="btn small" href="https://monteur7.gumroad.com/l/nuyoi/LANCEMENT?wanted=true">Try it</a></nav>
+</header></div>
+<main class="wrap article">
+<a class="back" href="/en/guides/">← All guides</a>
+<h1>Audio Out of Sync in Premiere Pro: How to Fix It Fast</h1>
+<p class="meta">3 min read</p>
+<p class="intro">Out-of-sync audio shows up right away on the lips. The hard part is knowing whether you have a fixed offset, a drift that keeps growing, or a broken link in the timeline.</p>
+<h2>Identify the type of offset first</h2>
+<p>The fix depends on the cause. Play the clip at three spots: start, middle, end.</p>
+<ul><li><strong>Constant offset</strong> (always 3 frames late, say): a simple nudge fixes it.</li><li><strong>Offset that grows</strong>: the drift comes from the file itself. A nudge will not hold.</li><li><strong>Offset that appeared after editing</strong>: the link between picture and sound was broken, or one track did not follow a cut.</li></ul>
+<h2>Nudge a constant offset</h2>
+<ol><li>Zoom into the timeline (<strong>+</strong> key) until you can see single frames.</li><li>Find a sharp reference: a clap, a hard consonant (P, B), a finger snap. Compare the waveform to the picture.</li><li>Unlink picture and sound: select the clip, then <strong>Clip &gt; Unlink</strong> (Ctrl+L).</li><li>Select only the audio clip and push it frame by frame with <strong>Alt + Left or Right arrow</strong>. <strong>Alt + Shift + arrow</strong> moves it five frames.</li><li>Check several words. When it holds, select both clips and use <strong>Clip &gt; Link</strong>.</li></ol>
+<aside class="tip">Under one frame of offset, think audio: audio clips can sit on sub-frame positions when you zoom in far enough.</aside>
+<h2>If the offset grows over the clip</h2>
+<p>This is typical of variable frame rate files: phones, screen recordings, some action cameras. The sound stays locked to time, the picture does not.</p>
+<ul><li>Convert the file to a constant frame rate with Adobe Media Encoder (export at 25, 30 or your sequence rate), then replace the original media.</li><li>Check that the external mic and the camera are not on different sample rates (44.1 kHz versus 48 kHz). Set the recorder to 48 kHz when you can.</li><li>On a very long take, a small drift between two clocks is normal. Split the clip into several pieces and nudge each one.</li></ul>
+<h2>Sound is off only during playback</h2>
+<p>Sometimes the edit is fine and only your monitoring lies. Bluetooth headphones add latency. Plug in wired headphones or speakers and play it again. If the delay is gone, your project is fine.</p>
+<p>Another case: playback stutters and the picture lags. Lower the playback resolution in the Program Monitor, or render the section (Enter).</p>
+<h2>Sync lost after a cut</h2>
+<p>This is the most common case in rough cuts. You ripple delete a gap, but only one track followed.</p>
+<ul><li>Check that picture and sound are still linked, and that your track locks and sync locks are set the way you intend.</li><li>With an external mic, make sure it is selected along with the video before you cut.</li><li>Once sync is lost, undo (Ctrl+Z) back to the last clean cut instead of nudging by eye.</li></ul>
+<p>The guide <a href="/en/guides/ripple-delete-multiple-tracks/">Ripple delete across multiple tracks without knocking audio out of sync</a> covers the method. To lock an external mic to the camera from the start, read <a href="/en/guides/sync-audio-video-premiere-pro-no-clap/">Sync Audio and Video in Premiere Pro Without a Clap</a>.</p>
+<h2>Keep it from happening again</h2>
+<ul><li>Record a sharp reference at the start of every take.</li><li>Use the same sample rate everywhere.</li><li>Convert variable frame rate files before you edit.</li><li>Make your cuts on all tracks at once.</li></ul>
+<h2>With Auto-dérush</h2>
+<p>Auto-dérush cuts silences on all selected tracks at the same time (video, external mic, reference audio), then closes the gaps. Sync is kept, which removes the most common cause of drift after a rough cut. The panel does not repair an offset that is already in your files.</p>
+<div class="cta"><h2>Do it in one click</h2><p>Auto-dérush cuts the silences from your footage in Premiere Pro, keeps video and mic in sync, and edits multicam podcasts.</p><a class="btn" href="https://monteur7.gumroad.com/l/nuyoi/LANCEMENT?wanted=true">Start your 7-day free trial</a><p class="trial">Then €9 a month, cancel anytime.</p></div>
+<section class="related"><h2>Read next</h2><div class="cards"><a class="card" href="/en/guides/remove-silences-premiere-pro/"><h3>How to remove silences in Premiere Pro: the manual way and the automatic way</h3><p>How to cut the silences out of footage in Premiere Pro: by hand with Add Edit and Ripple Delete, or in one click with Auto-dérush.</p></a><a class="card" href="/en/guides/edit-an-interview-fast/"><h3>How to edit an interview fast in Premiere Pro</h3><p>A 4-step method to go from a raw interview to a clean first cut, by automatically removing silences and hesitations.</p></a><a class="card" href="/en/guides/choose-silence-threshold-db/"><h3>What dB threshold should you use to detect silences?</h3><p>Background noise, voice level, detection threshold: how to set the decibel threshold to cut silences without clipping words.</p></a></div></section>
+</main>
+<footer><div class="wrap">© 2026 Auto-dérush. Premiere Pro is a trademark of Adobe, not affiliated with this product.<br><span class="legal"><a href="/en/legal-notice/">Legal notice</a> · <a href="/en/terms/">Subscription and usage terms</a></span></div></footer>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Edit a Filmed Conference or Keynote in Premiere Pro | Auto-dérush</title>
+<meta name="description" content="How to edit a filmed conference or keynote: sync the board audio, switch between cameras, add slides and cut dead time without losing sync.">
+<link rel="canonical" href="https://auto-derush.github.io/en/guides/edit-a-filmed-conference-keynote/">
+<link rel="alternate" hreflang="fr" href="https://auto-derush.github.io/guides/monter-une-conference-filmee-premiere-pro/">
+<link rel="alternate" hreflang="en" href="https://auto-derush.github.io/en/guides/edit-a-filmed-conference-keynote/">
+<link rel="alternate" hreflang="x-default" href="https://auto-derush.github.io/en/guides/edit-a-filmed-conference-keynote/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Edit a Filmed Conference or Keynote in Premiere Pro | Auto-dérush">
+<meta property="og:description" content="How to edit a filmed conference or keynote: sync the board audio, switch between cameras, add slides and cut dead time without losing sync.">
+<meta property="og:url" content="https://auto-derush.github.io/en/guides/edit-a-filmed-conference-keynote/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/guides.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to Edit a Filmed Conference or Keynote in Premiere Pro","description":"How to edit a filmed conference or keynote: sync the board audio, switch between cameras, add slides and cut dead time without losing sync.","inLanguage":"en","author":{"@type":"Organization","name":"Auto-dérush","url":"https://auto-derush.github.io"},"datePublished":"2026-11-30","mainEntityOfPage":"https://auto-derush.github.io/en/guides/edit-a-filmed-conference-keynote/"}</script>
+<script data-goatcounter="https://autoderush.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="wrap"><header>
+  <a class="logo" href="/?lang=en">Auto-<span>dérush</span></a>
+  <nav><a href="/en/guides/">Guides</a><a class="lang" href="/guides/monter-une-conference-filmee-premiere-pro/">Français</a><a class="btn small" href="https://monteur7.gumroad.com/l/nuyoi/LANCEMENT?wanted=true">Try it</a></nav>
+</header></div>
+<main class="wrap article">
+<a class="back" href="/en/guides/">← All guides</a>
+<h1>How to Edit a Filmed Conference or Keynote in Premiere Pro</h1>
+<p class="meta">3 min read</p>
+<p class="intro">A conference often runs an hour or more, with one person talking. The job is not cutting a lot. It is syncing well, choosing the right shots and delivering clean sound.</p>
+<h2>Before you edit: get the right material</h2>
+<p>Most of the work happens before you open Premiere Pro. Ask the organizer for:</p>
+<ul><li><strong>The board feed</strong> (the output of the mixing desk). It is almost always better than the camera mic, which picks up the room, the echo and the audience.</li><li><strong>The slides</strong> as a PDF or video, or a recording of the projector feed.</li><li><strong>The full, uncut files from each camera.</strong></li></ul>
+<aside class="tip">Always keep the camera audio, even if it is poor. You need it as a sync reference.</aside>
+<h2>Step 1: sync your sources</h2>
+<p>Import everything into one project. Put the cameras and the board audio in a sequence. Select the clips, right-click, then choose <strong>Synchronize</strong>. Premiere aligns them using the audio waveforms. This works well as long as each camera recorded some sound, even a weak one.</p>
+<p>Check in two places: the start and the end. Over an hour, a slight drift can happen. If the audio slides, <a href="/en/guides/fix-audio-out-of-sync-premiere-pro/">Audio Out of Sync in Premiere Pro: How to Fix It Fast</a> covers what to do.</p>
+<p>With several cameras, create a multi-camera source sequence from the selected clips. The <a href="/en/guides/create-multicam-sequence-premiere-pro/">Multicam Premiere Pro Tutorial</a> walks through the settings.</p>
+<h2>Step 2: choose your audio</h2>
+<p>Once synced, mute the camera mics. Keep the board track. Listen for five minutes with headphones. Look for clipping, handling noise and moments when the speaker turns away from the mic.</p>
+<p>For steady background noise (ventilation, air conditioning), treat it once on the board track, not on every camera.</p>
+<h2>Step 3: build the shot rhythm</h2>
+<p>A filmed conference gets boring fast if the shot never changes. A simple rule:</p>
+<ol><li><strong>Wide shot</strong> to set the scene and when the speaker moves around.</li><li><strong>Close-up</strong> on the face when they tell a story, stress a point or joke.</li><li><strong>Full-screen slide</strong> when it carries the information, with the voice over it.</li><li><strong>Audience shot</strong> rarely, two or three seconds, for a reaction or a question.</li></ol>
+<p>Cut on the start of a sentence or on a gesture, never in the middle of a word. Do not change shots too often: the viewer has to be able to read the slide.</p>
+<h3>Slides</h3>
+<p>Two options. Either you replace the camera with the projector recording, or you place the slide as a picture-in-picture next to the speaker. The second keeps the link between the person and what they say, and suits shorter talks.</p>
+<h2>Step 4: cut the dead time</h2>
+<p>A keynote has few silences, but it does have some: the speaker drinks water, looks for a slide, waits for an answer from the room, the demo video will not start. To cut a section by hand:</p>
+<ol><li>Put the playhead at the start of the section and press <strong>Ctrl+K</strong> to add an edit.</li><li>Do the same at the end.</li><li>Select the piece and press <strong>Shift+Delete</strong> (ripple delete).</li></ol>
+<p>With several tracks (camera, board, slides), make sure ripple applies to all affected tracks, or the audio shifts. See <a href="/en/guides/ripple-delete-multiple-tracks/">Ripple delete across multiple tracks without knocking audio out of sync</a>.</p>
+<h2>With Auto-dérush</h2>
+<p>On a long take, silences number in the dozens. Auto-dérush cuts them on all selected tracks at once (camera, board mic, reference audio), then closes the gaps: sync is kept. Use the <strong>Large</strong> preset to keep the pauses of a speaker who takes their time. The &quot;Analyser la sélection&quot; button suggests a dB threshold based on the room noise.</p>
+<p>To be straight about it: the plugin does not cut &quot;ums&quot; or flubbed sentences, and it does not do captions or mixing. A pause in a noisy room may also stay above the threshold. In that case the panel tells you the voice and the noise are too close.</p>
+<h2>Step 5: export</h2>
+<p>Check the loudness before you export. For YouTube, see <a href="/en/guides/normalize-volume-youtube-premiere-pro/">Normalize Volume for YouTube (-14 LUFS) in Premiere Pro</a>. Consider exporting a short version too: two-minute excerpts get shared more easily than a full talk.</p>
+<div class="cta"><h2>Do it in one click</h2><p>Auto-dérush cuts the silences from your footage in Premiere Pro, keeps video and mic in sync, and edits multicam podcasts.</p><a class="btn" href="https://monteur7.gumroad.com/l/nuyoi/LANCEMENT?wanted=true">Start your 7-day free trial</a><p class="trial">Then €9 a month, cancel anytime.</p></div>
+<section class="related"><h2>Read next</h2><div class="cards"><a class="card" href="/en/guides/remove-silences-premiere-pro/"><h3>How to remove silences in Premiere Pro: the manual way and the automatic way</h3><p>How to cut the silences out of footage in Premiere Pro: by hand with Add Edit and Ripple Delete, or in one click with Auto-dérush.</p></a><a class="card" href="/en/guides/edit-an-interview-fast/"><h3>How to edit an interview fast in Premiere Pro</h3><p>A 4-step method to go from a raw interview to a clean first cut, by automatically removing silences and hesitations.</p></a><a class="card" href="/en/guides/choose-silence-threshold-db/"><h3>What dB threshold should you use to detect silences?</h3><p>Background noise, voice level, detection threshold: how to set the decibel threshold to cut silences without clipping words.</p></a></div></section>
+</main>
+<footer><div class="wrap">© 2026 Auto-dérush. Premiere Pro is a trademark of Adobe, not affiliated with this product.<br><span class="legal"><a href="/en/legal-notice/">Legal notice</a> · <a href="/en/terms/">Subscription and usage terms</a></span></div></footer>
+</body>
+</html>

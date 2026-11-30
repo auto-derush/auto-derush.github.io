@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Son décalé sur la vidéo dans Premiere : comment corriger | Auto-dérush</title>
+<meta name="description" content="Le son est décalé par rapport à l'image dans Premiere ? Repérez la cause, recalez le son à l'image près et évitez que le décalage revienne.">
+<link rel="canonical" href="https://auto-derush.github.io/guides/corriger-decalage-son-image-premiere/">
+<link rel="alternate" hreflang="fr" href="https://auto-derush.github.io/guides/corriger-decalage-son-image-premiere/">
+<link rel="alternate" hreflang="en" href="https://auto-derush.github.io/en/guides/fix-audio-out-of-sync-premiere/">
+<link rel="alternate" hreflang="x-default" href="https://auto-derush.github.io/en/guides/fix-audio-out-of-sync-premiere/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Son décalé sur la vidéo dans Premiere : comment corriger | Auto-dérush">
+<meta property="og:description" content="Le son est décalé par rapport à l'image dans Premiere ? Repérez la cause, recalez le son à l'image près et évitez que le décalage revienne.">
+<meta property="og:url" content="https://auto-derush.github.io/guides/corriger-decalage-son-image-premiere/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/guides.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Son décalé sur la vidéo dans Premiere : comment corriger","description":"Le son est décalé par rapport à l'image dans Premiere ? Repérez la cause, recalez le son à l'image près et évitez que le décalage revienne.","inLanguage":"fr","author":{"@type":"Organization","name":"Auto-dérush","url":"https://auto-derush.github.io"},"datePublished":"2026-11-23","mainEntityOfPage":"https://auto-derush.github.io/guides/corriger-decalage-son-image-premiere/"}</script>
+<script data-goatcounter="https://autoderush.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="wrap"><header>
+  <a class="logo" href="/">Auto-<span>dérush</span></a>
+  <nav><a href="/guides/">Guides</a><a class="lang" href="/en/guides/fix-audio-out-of-sync-premiere/">English</a><a class="btn small" href="https://monteur7.gumroad.com/l/nuyoi/LANCEMENT?wanted=true">Essayer</a></nav>
+</header></div>
+<main class="wrap article">
+<a class="back" href="/guides/">← Tous les guides</a>
+<h1>Son décalé sur la vidéo dans Premiere : comment corriger</h1>
+<p class="meta">3 min de lecture</p>
+<p class="intro">Un son décalé se voit tout de suite sur les lèvres. Le plus dur est de savoir s'il s'agit d'un décalage fixe, d'une dérive qui grandit, ou d'un lien cassé dans la timeline.</p>
+<h2>Commencez par identifier le type de décalage</h2>
+<p>La correction dépend de la cause. Lisez le clip à trois endroits : début, milieu, fin.</p>
+<ul><li><strong>Décalage constant</strong> (toujours 3 images de retard, par exemple) : un simple recalage suffit.</li><li><strong>Décalage qui grandit</strong> : la dérive vient du fichier lui-même. Un recalage ne tiendra pas.</li><li><strong>Décalage apparu après un montage</strong> : le lien entre l'image et le son a été cassé, ou une piste n'a pas suivi une coupe.</li></ul>
+<h2>Recaler un décalage constant</h2>
+<ol><li>Zoomez sur la timeline (touche <strong>+</strong>) jusqu'à voir les images une par une.</li><li>Repérez un repère net : un clap, une consonne forte (P, B), un claquement de doigts. Comparez l'onde sonore et l'image.</li><li>Déliez l'image et le son : sélectionnez le clip, puis <strong>Clip &gt; Dissocier</strong> (Ctrl+L).</li><li>Sélectionnez seulement le clip audio et poussez-le image par image avec <strong>Alt + flèche gauche ou droite</strong>. <strong>Alt + Maj + flèche</strong> le déplace de cinq images.</li><li>Relisez sur plusieurs mots. Quand c'est bon, sélectionnez les deux clips et refaites <strong>Clip &gt; Lier</strong>.</li></ol>
+<aside class="tip">Si le décalage est inférieur à une image, regardez plutôt du côté de l'audio : les clips audio peuvent se caler sur des fractions d'image quand vous zoomez fortement.</aside>
+<h2>Si le décalage grandit au fil du clip</h2>
+<p>C'est typique des fichiers à fréquence d'images variable : téléphone, enregistrement d'écran, certaines caméras d'action. Le son reste calé sur le temps, l'image non.</p>
+<ul><li>Passez le fichier en fréquence d'images constante avec Adobe Media Encoder (exportez-le en 25, 30 ou la cadence de votre séquence), puis remplacez le média d'origine.</li><li>Vérifiez aussi que le micro externe et la caméra n'ont pas des fréquences d'échantillonnage différentes (44,1 kHz contre 48 kHz). Réglez le micro sur 48 kHz quand c'est possible.</li><li>Sur une prise très longue, une petite dérive est normale entre deux horloges. Coupez le clip en plusieurs morceaux et recalez chacun.</li></ul>
+<h2>Un son décalé seulement à la lecture</h2>
+<p>Parfois le montage est bon et seule l'écoute ment. Un casque Bluetooth ajoute un retard à la lecture. Branchez un casque filaire ou des enceintes, puis relisez. Si le retard disparaît, votre projet n'a aucun problème.</p>
+<p>Un autre cas : le lecteur saccade, l'image prend du retard. Baissez la qualité de lecture dans le moniteur programme, ou générez les rendus (Entrée) sur la zone concernée.</p>
+<h2>Le son perd la synchro après une coupe</h2>
+<p>Ce cas est le plus fréquent en dérush. Vous supprimez un blanc avec propagation, mais une seule piste a suivi.</p>
+<ul><li>Vérifiez que l'image et le son sont toujours liés, et que les verrous de piste et le verrouillage de synchro sont réglés comme vous le voulez.</li><li>Si vous avez un micro externe, vérifiez qu'il est sélectionné avec la vidéo avant de couper.</li><li>Une fois la synchro perdue, annulez (Ctrl+Z) jusqu'à la dernière coupe propre plutôt que de recaler à l'œil.</li></ul>
+<p>Le guide <a href="/guides/supprimer-avec-propagation-plusieurs-pistes/">Supprimer avec propagation sur plusieurs pistes sans désynchroniser le son</a> détaille la méthode. Pour recaler un micro externe sur la caméra dès le départ, lisez <a href="/guides/synchroniser-audio-video-premiere/">Synchroniser audio et vidéo dans Premiere, sans clap</a>.</p>
+<h2>Éviter que ça se reproduise</h2>
+<ul><li>Enregistrez un repère net au début de chaque prise.</li><li>Gardez la même fréquence d'échantillonnage partout.</li><li>Convertissez les fichiers à fréquence variable avant de monter.</li><li>Faites vos coupes sur toutes les pistes à la fois.</li></ul>
+<h2>Avec Auto-dérush</h2>
+<p>Auto-dérush coupe les blancs sur toutes les pistes sélectionnées en même temps (vidéo, micro externe, son témoin), puis recolle le montage. La synchro est gardée, ce qui supprime la cause la plus courante de décalage après dérush. Le panneau ne répare pas un décalage déjà présent dans vos fichiers.</p>
+<div class="cta"><h2>Faites-le en un clic</h2><p>Auto-dérush coupe les blancs de vos rushs dans Premiere, garde la vidéo et le micro synchronisés et monte vos podcasts multicam.</p><a class="btn" href="https://monteur7.gumroad.com/l/nuyoi/LANCEMENT?wanted=true">Essai gratuit de 7 jours</a><p class="trial">Puis 9 € par mois, sans engagement.</p></div>
+<section class="related"><h2>À lire aussi</h2><div class="cards"><a class="card" href="/guides/monter-table-ronde-plusieurs-intervenants/"><h3>Monter une table ronde à plusieurs intervenants (3 ou 4)</h3><p>Monter une table ronde ou un débat à 3 ou 4 intervenants dans Premiere : synchro, séquence multicam, choix des plans, silences et son.</p></a><a class="card" href="/guides/monter-une-conference-filmee-premiere/"><h3>Monter une conférence filmée dans Premiere : méthode</h3><p>Monter une conférence filmée : récupérer le son de la régie, synchroniser, alterner les plans, insérer les slides et couper les temps morts.</p></a><a class="card" href="/guides/supprimer-les-blancs-premiere/"><h3>Supprimer les blancs dans Premiere : la méthode manuelle et la méthode automatique</h3><p>Comment couper les silences d'un rush dans Premiere : à la main avec le cutter et la suppression avec propagation, ou en un clic avec Auto-dérush.</p></a></div></section>
+</main>
+<footer><div class="wrap">© 2026 Auto-dérush. Premiere est une marque d'Adobe, sans lien avec ce produit.<br><span class="legal"><a href="/mentions-legales/">Mentions légales</a> · <a href="/cgv/">Conditions d'abonnement et d'utilisation</a></span></div></footer>
+</body>
+</html>

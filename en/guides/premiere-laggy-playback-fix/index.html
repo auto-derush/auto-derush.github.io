@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Premiere Laggy Playback: How to Make the Timeline Smooth | Auto-dérush</title>
+<meta name="description" content="Premiere playback stuttering? Lower playback resolution, create proxies, clear the media cache and render the timeline. A step-by-step fix.">
+<link rel="canonical" href="https://auto-derush.github.io/en/guides/premiere-laggy-playback-fix/">
+<link rel="alternate" hreflang="fr" href="https://auto-derush.github.io/guides/premiere-lent-lecture-saccadee-solutions/">
+<link rel="alternate" hreflang="en" href="https://auto-derush.github.io/en/guides/premiere-laggy-playback-fix/">
+<link rel="alternate" hreflang="x-default" href="https://auto-derush.github.io/en/guides/premiere-laggy-playback-fix/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Premiere Laggy Playback: How to Make the Timeline Smooth | Auto-dérush">
+<meta property="og:description" content="Premiere playback stuttering? Lower playback resolution, create proxies, clear the media cache and render the timeline. A step-by-step fix.">
+<meta property="og:url" content="https://auto-derush.github.io/en/guides/premiere-laggy-playback-fix/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/guides.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Premiere Laggy Playback: How to Make the Timeline Smooth","description":"Premiere playback stuttering? Lower playback resolution, create proxies, clear the media cache and render the timeline. A step-by-step fix.","inLanguage":"en","author":{"@type":"Organization","name":"Auto-dérush","url":"https://auto-derush.github.io"},"datePublished":"2026-12-05","mainEntityOfPage":"https://auto-derush.github.io/en/guides/premiere-laggy-playback-fix/"}</script>
+<script data-goatcounter="https://autoderush.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="wrap"><header>
+  <a class="logo" href="/?lang=en">Auto-<span>dérush</span></a>
+  <nav><a href="/en/guides/">Guides</a><a class="lang" href="/guides/premiere-lent-lecture-saccadee-solutions/">Français</a><a class="btn small" href="https://monteur7.gumroad.com/l/nuyoi/LANCEMENT?wanted=true">Try it</a></nav>
+</header></div>
+<main class="wrap article">
+<a class="back" href="/en/guides/">← All guides</a>
+<h1>Premiere Laggy Playback: How to Make the Timeline Smooth</h1>
+<p class="meta">3 min read</p>
+<p class="intro">Premiere stutters on playback, especially with 4K or heavy camera files. Here is what fixes it, in order, from quickest to most effective.</p>
+<h2>Start with playback resolution</h2>
+<p>It is the quickest setting, and it does not affect your export.</p>
+<ol><li>In the Program Monitor, click the wrench icon (Settings menu).</li><li>Find <strong>Playback Resolution</strong>.</li><li>Go from Full to <strong>1/2</strong>, then <strong>1/4</strong> if it still stutters.</li></ol>
+<p>The picture gets a little softer while you edit. The export stays at full quality. On a normal-sized monitor, 1/2 is barely visible.</p>
+<aside class="tip">Tip: when you are cutting dialogue, you are mostly listening. 1/4 is plenty for rough cutting.</aside>
+<h2>Find what is actually heavy</h2>
+<p>A file is heavy because of its codec, not its size. The worst offenders:</p>
+<ul><li>phone footage in <strong>H.264 / HEVC</strong> (especially 10-bit or 60 fps);</li><li>clips with <strong>variable frame rate</strong> (screen recordings, video calls, phones);</li><li>4K and above, on a computer without a recent graphics card.</li></ul>
+<p>If only some clips stutter, the file is the problem, not your machine. That is where proxies help.</p>
+<h2>Create proxies</h2>
+<p>A proxy is a lightweight copy of the clip. Premiere uses it for display and goes back to the original for export.</p>
+<ol><li>In the Project panel, select your clips.</li><li>Right-click, then <strong>Proxy &gt; Create Proxies</strong>.</li><li>Pick a light format (a ProRes Proxy style preset or low-resolution H.264) and a destination folder.</li><li>Let Premiere build them. The work happens in Adobe Media Encoder.</li></ol>
+<p>To see proxies, add the <strong>Toggle Proxies</strong> button to the Program Monitor toolbar using the <strong>+</strong> at the bottom right of the monitor. Turn it on and playback gets smooth. Turn it off before exporting if your export settings do not already use the originals.</p>
+<p>You can also enable proxy creation at import, in the Project panel's <strong>Ingest Settings</strong>. For a long shoot, that is the most comfortable route.</p>
+<h2>Render the section that stutters</h2>
+<p>If only one passage is a problem (effects, color, titles), render it:</p>
+<ol><li>Set In and Out points around it (I and O).</li><li>Press <strong>Enter</strong> to render the range.</li></ol>
+<p>The bar above the timeline goes from red or yellow to green once rendered. Playback of that range becomes smooth.</p>
+<h2>Clear the cache and check your drives</h2>
+<ul><li>In Preferences, open <strong>Media Cache</strong> and delete unused cache files. A full or corrupted cache slows everything.</li><li>Keep the cache and your footage on an <strong>SSD</strong>, not on a nearly full system drive and not on an old hard disk.</li><li>Close other heavy software (browser, other video apps).</li><li>In Project Settings, check that the renderer uses GPU acceleration, if your machine offers it.</li></ul>
+<h2>Lighten the timeline itself</h2>
+<p>The more cuts, layers and effects a timeline holds, the heavier it is. Turn off heavy effects while you edit, and delete empty tracks. A timeline full of tiny clips from a manual rough cut is also slower to play than a clean one. On an interview, once the silences are cut, playback is often steadier: see <a href="/en/guides/remove-silences-premiere/">how to remove silences in Premiere</a>.</p>
+<h2>With Auto-dérush</h2>
+<p>Auto-dérush does not make Premiere display faster: that depends on your files and your machine. It helps with the next step, cutting the silences. Switch to proxies to work, run the cut on your selection, then check the result. A 10-minute interview is processed in under 30 seconds. For the rest of the workflow, see <a href="/en/guides/edit-an-interview-fast/">how to edit an interview fast</a>.</p>
+<h2>The order to remember</h2>
+<ol><li>Playback resolution at 1/2 or 1/4.</li><li>Proxies for heavy H.264 / HEVC files.</li><li>Render the effect-heavy sections.</li><li>Clear the cache, use an SSD, close other software.</li></ol>
+<div class="cta"><h2>Do it in one click</h2><p>Auto-dérush cuts the silences from your footage in Premiere, keeps video and mic in sync, and edits multicam podcasts.</p><a class="btn" href="https://monteur7.gumroad.com/l/nuyoi/LANCEMENT?wanted=true">Start your 7-day free trial</a><p class="trial">Then €9 a month, cancel anytime.</p></div>
+<section class="related"><h2>Read next</h2><div class="cards"><a class="card" href="/en/guides/remove-silences-premiere/"><h3>How to remove silences in Premiere: the manual way and the automatic way</h3><p>How to cut the silences out of footage in Premiere: by hand with Add Edit and Ripple Delete, or in one click with Auto-dérush.</p></a><a class="card" href="/en/guides/edit-an-interview-fast/"><h3>How to edit an interview fast in Premiere</h3><p>A 4-step method to go from a raw interview to a clean first cut, by automatically removing silences and hesitations.</p></a><a class="card" href="/en/guides/choose-silence-threshold-db/"><h3>What dB threshold should you use to detect silences?</h3><p>Background noise, voice level, detection threshold: how to set the decibel threshold to cut silences without clipping words.</p></a></div></section>
+</main>
+<footer><div class="wrap">© 2026 Auto-dérush. Premiere is a trademark of Adobe, not affiliated with this product.<br><span class="legal"><a href="/en/legal-notice/">Legal notice</a> · <a href="/en/terms/">Subscription and usage terms</a></span></div></footer>
+</body>
+</html>

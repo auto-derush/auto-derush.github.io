@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proxy Premiere : monter de la 4K sur un PC modeste | Auto-dérush</title>
+<meta name="description" content="Proxy Premiere : créez des fichiers légers, activez le bouton Toggle Proxies et montez de la 4K fluide sur un PC modeste, puis exportez en pleine qualité.">
+<link rel="canonical" href="https://auto-derush.github.io/guides/utiliser-proxy-premiere-monter-4k/">
+<link rel="alternate" hreflang="fr" href="https://auto-derush.github.io/guides/utiliser-proxy-premiere-monter-4k/">
+<link rel="alternate" hreflang="en" href="https://auto-derush.github.io/en/guides/use-proxies-premiere-edit-4k/">
+<link rel="alternate" hreflang="x-default" href="https://auto-derush.github.io/en/guides/use-proxies-premiere-edit-4k/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Proxy Premiere : monter de la 4K sur un PC modeste | Auto-dérush">
+<meta property="og:description" content="Proxy Premiere : créez des fichiers légers, activez le bouton Toggle Proxies et montez de la 4K fluide sur un PC modeste, puis exportez en pleine qualité.">
+<meta property="og:url" content="https://auto-derush.github.io/guides/utiliser-proxy-premiere-monter-4k/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/guides.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Proxy Premiere : monter de la 4K sur un PC modeste","description":"Proxy Premiere : créez des fichiers légers, activez le bouton Toggle Proxies et montez de la 4K fluide sur un PC modeste, puis exportez en pleine qualité.","inLanguage":"fr","author":{"@type":"Organization","name":"Auto-dérush","url":"https://auto-derush.github.io"},"datePublished":"2026-12-28","mainEntityOfPage":"https://auto-derush.github.io/guides/utiliser-proxy-premiere-monter-4k/"}</script>
+<script data-goatcounter="https://autoderush.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="wrap"><header>
+  <a class="logo" href="/">Auto-<span>dérush</span></a>
+  <nav><a href="/guides/">Guides</a><a class="lang" href="/en/guides/use-proxies-premiere-edit-4k/">English</a><a class="btn small" href="https://monteur7.gumroad.com/l/nuyoi/LANCEMENT?wanted=true">Essayer</a></nav>
+</header></div>
+<main class="wrap article">
+<a class="back" href="/guides/">← Tous les guides</a>
+<h1>Proxy Premiere : monter de la 4K sur un PC modeste</h1>
+<p class="meta">3 min de lecture</p>
+<p class="intro">Un proxy est une copie légère de votre rushes 4K. Vous montez sur la copie, vous exportez avec l'original. Voici la méthode complète, du réglage à l'export.</p>
+<h2>Ce qu'est un proxy, et quand s'en servir</h2>
+<p>Un proxy est un fichier de même durée que votre rush, mais en plus petite résolution et plus facile à décoder. Premiere lit le proxy pendant le montage. À l'export, il repart des fichiers d'origine, donc la qualité finale ne bouge pas.</p>
+<p>Les proxys servent dans trois cas :</p>
+<ul><li>vos rushes sont en 4K, surtout en H.264 ou H.265 (caméra hybride, drone, téléphone) ;</li><li>la lecture saccade alors que votre machine n'est pas saturée en mémoire ;</li><li>vous montez sur un portable ou un vieux PC.</li></ul>
+<p>Si la lecture est fluide, n'en créez pas. Vous perdriez du temps et de la place disque pour rien. Si elle saccade pour une autre raison, regardez d'abord <a href="/guides/premiere-lent-lecture-saccadee-solutions/">Premiere lent : lecture saccadée</a>.</p>
+<h2>Créer des proxys sur des clips déjà importés</h2>
+<ol><li>Dans le panneau Projet, sélectionnez les clips (ou un chutier entier).</li><li>Clic droit &gt; <strong>Proxy</strong> &gt; <strong>Create Proxies</strong>.</li><li>Choisissez le <strong>Format</strong> : H.264 est léger à créer et à lire. GoPro CineForm ou ProRes Proxy donnent des fichiers plus gros, mais plus doux pour le processeur.</li><li>Choisissez un préréglage en résolution réduite. Pour de la 4K, du 1280 x 720 ou du 1920 x 1080 suffit largement.</li><li>Choisissez la destination : à côté des originaux, ou dans un dossier à vous sur un disque rapide.</li><li>Validez. Premiere ouvre Media Encoder, qui fabrique les fichiers en arrière-plan. Vous pouvez continuer à travailler.</li></ol>
+<aside class="tip">Gardez la même fréquence d'images et le même ratio que l'original. C'est le préréglage qui s'en charge, ne le bricolez pas.</aside>
+<h2>Créer les proxys dès l'import</h2>
+<p>C'est le plus pratique si vous tournez toujours en 4K. Ouvrez <strong>Project &gt; Project Settings &gt; Ingest Settings</strong> (ou l'option d'ingestion dans la fenêtre d'import), cochez l'ingestion, puis choisissez <strong>Create Proxies</strong> et le préréglage. Chaque média importé est alors suivi de son proxy.</p>
+<h2>Afficher les proxys dans le moniteur</h2>
+<p>Les proxys existent, mais Premiere ne les lit pas forcément. Il faut ajouter le bouton <strong>Toggle Proxies</strong> :</p>
+<ol><li>Dans le moniteur Programme, cliquez sur le <strong>+</strong> en bas à droite (éditeur de boutons).</li><li>Glissez le bouton <strong>Toggle Proxies</strong> dans la barre.</li><li>Cliquez dessus : il devient bleu quand les proxys sont lus.</li></ol>
+<p>La lecture doit devenir nettement plus fluide. Si rien ne change, vérifiez que les proxys sont bien terminés dans Media Encoder.</p>
+<h2>Rattacher des proxys existants</h2>
+<p>Si vous avez déjà des proxys (faits par une autre personne, ou un projet rouvert sur un autre disque) : sélectionnez les clips, clic droit &gt; <strong>Proxy</strong> &gt; <strong>Attach Proxies</strong>, puis indiquez les fichiers. Les noms doivent correspondre à ceux des originaux.</p>
+<h2>Avant l'export</h2>
+<p>Désactivez <strong>Toggle Proxies</strong> et regardez l'image : elle doit être nette. Dans la fenêtre d'export, vérifiez qu'aucune option d'utilisation des proxys n'est cochée. Exportez ensuite comme d'habitude : le fichier final est calculé à partir des originaux 4K.</p>
+<h2>Erreurs fréquentes</h2>
+<ul><li><strong>Proxys créés puis dossier déplacé</strong> : les clips passent hors ligne. Gardez les proxys à un emplacement stable, ou rattachez-les de nouveau.</li><li><strong>Résolution proxy trop haute</strong> : vous gardez la lenteur. Descendez d'un cran.</li><li><strong>Étalonnage ou recadrage fin sur proxy</strong> : jugez la netteté et la couleur avec les proxys désactivés.</li><li><strong>Disque lent</strong> : un proxy sur un vieux disque dur mécanique n'aide pas. Mettez-le sur un SSD.</li></ul>
+<h2>Le dérush avant tout</h2>
+<p>Le plus gros gain sur une machine modeste reste de monter moins de matière. Retirer les blancs d'abord allège la timeline avant même de parler de proxys. Pour une interview ou un podcast, c'est le rôle d'Auto-dérush : une interview de 10 minutes est traitée en moins de 30 secondes. La méthode à la main est dans <a href="/guides/supprimer-les-blancs-premiere/">Supprimer les blancs dans Premiere</a>.</p>
+<div class="cta"><h2>Faites-le en un clic</h2><p>Auto-dérush coupe les blancs de vos rushs dans Premiere, garde la vidéo et le micro synchronisés et monte vos podcasts multicam.</p><a class="btn" href="https://monteur7.gumroad.com/l/nuyoi/LANCEMENT?wanted=true">Essai gratuit de 7 jours</a><p class="trial">Puis 9 € par mois, sans engagement.</p></div>
+<section class="related"><h2>À lire aussi</h2><div class="cards"><a class="card" href="/guides/supprimer-les-blancs-premiere/"><h3>Supprimer les blancs dans Premiere : la méthode manuelle et la méthode automatique</h3><p>Comment couper les silences d'un rush dans Premiere : à la main avec le cutter et la suppression avec propagation, ou en un clic avec Auto-dérush.</p></a><a class="card" href="/guides/derusher-une-interview-rapidement/"><h3>Dérusher une interview rapidement dans Premiere</h3><p>Une méthode en 4 étapes pour passer d'une interview brute à un premier montage propre, en coupant automatiquement les silences et les hésitations.</p></a><a class="card" href="/guides/choisir-le-seuil-en-db/"><h3>Quel seuil en dB choisir pour détecter les silences ?</h3><p>Bruit de fond, niveau de voix, seuil de détection : comment régler le seuil en décibels pour couper les silences sans couper les mots.</p></a></div></section>
+</main>
+<footer><div class="wrap">© 2026 Auto-dérush. Premiere est une marque d'Adobe, sans lien avec ce produit.<br><span class="legal"><a href="/mentions-legales/">Mentions légales</a> · <a href="/cgv/">Conditions d'abonnement et d'utilisation</a></span></div></footer>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Premiere Proxy Workflow: Edit 4K on a Modest PC Smoothly | Auto-dérush</title>
+<meta name="description" content="Create proxies in Premiere to edit 4K smoothly on a modest PC: ingest settings, the Toggle Proxies button, and exporting at full quality.">
+<link rel="canonical" href="https://auto-derush.github.io/en/guides/use-proxies-premiere-4k-modest-pc/">
+<link rel="alternate" hreflang="fr" href="https://auto-derush.github.io/guides/utiliser-proxys-premiere-4k-pc-modeste/">
+<link rel="alternate" hreflang="en" href="https://auto-derush.github.io/en/guides/use-proxies-premiere-4k-modest-pc/">
+<link rel="alternate" hreflang="x-default" href="https://auto-derush.github.io/en/guides/use-proxies-premiere-4k-modest-pc/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Premiere Proxy Workflow: Edit 4K on a Modest PC Smoothly | Auto-dérush">
+<meta property="og:description" content="Create proxies in Premiere to edit 4K smoothly on a modest PC: ingest settings, the Toggle Proxies button, and exporting at full quality.">
+<meta property="og:url" content="https://auto-derush.github.io/en/guides/use-proxies-premiere-4k-modest-pc/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/guides.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Premiere Proxy Workflow: Edit 4K on a Modest PC Smoothly","description":"Create proxies in Premiere to edit 4K smoothly on a modest PC: ingest settings, the Toggle Proxies button, and exporting at full quality.","inLanguage":"en","author":{"@type":"Organization","name":"Auto-dérush","url":"https://auto-derush.github.io"},"datePublished":"2026-12-28","mainEntityOfPage":"https://auto-derush.github.io/en/guides/use-proxies-premiere-4k-modest-pc/"}</script>
+<script data-goatcounter="https://autoderush.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="wrap"><header>
+  <a class="logo" href="/?lang=en">Auto-<span>dérush</span></a>
+  <nav><a href="/en/guides/">Guides</a><a class="lang" href="/guides/utiliser-proxys-premiere-4k-pc-modeste/">Français</a><a class="btn small" href="https://monteur7.gumroad.com/l/nuyoi/LANCEMENT?wanted=true">Try it</a></nav>
+</header></div>
+<main class="wrap article">
+<a class="back" href="/en/guides/">← All guides</a>
+<h1>Premiere Proxy Workflow: Edit 4K on a Modest PC Smoothly</h1>
+<p class="meta">3 min read</p>
+<p class="intro">A proxy is a lightweight copy of your footage that Premiere plays instead of the original while you edit. Playback stays smooth, and the export still uses your original 4K.</p>
+<h2>What a proxy is, and when you need one</h2>
+<p>A proxy is a smaller file (lower resolution and bitrate) linked to your 4K clip. Premiere shows it in the Program Monitor and the timeline. At export, it goes back to the original file.</p>
+<p>Proxies help most when:</p>
+<ul><li>your footage is heavily compressed H.264 or H.265 (camera, phone, drone);</li><li>your PC has no recent graphics card;</li><li>playback stutters as soon as you stack two video tracks.</li></ul>
+<p>If playback is choppy for another reason (cache, full drive, effects), start with <a href="/en/guides/premiere-laggy-playback-fix/">Premiere Laggy Playback: How to Make the Timeline Smooth</a>.</p>
+<h2>Method 1: create proxies on import</h2>
+<p>This is the cleanest way, because everything is ready before you start cutting.</p>
+<ol><li>In the Import workspace or the Media Browser, tick <strong>Ingest</strong>.</li><li>Choose <strong>Create Proxies</strong> in the ingest settings.</li><li>Pick a preset. On a modest PC, choose a light format: a low-resolution H.264 preset is small and quick to create. A ProRes Proxy type format is easier for the processor to play, but takes more disk space.</li><li>Choose the destination folder. Use a fast drive if you have one, ideally not the one holding the originals.</li><li>Import. Premiere sends the job to Adobe Media Encoder, which builds the proxies in the background.</li></ol>
+<p>You can start editing meanwhile. Premiere plays the original until the proxy is ready.</p>
+<h2>Method 2: create proxies for clips already imported</h2>
+<ol><li>Select the clips in the Project panel.</li><li>Right-click, choose <strong>Proxy</strong>, then <strong>Create Proxies</strong>.</li><li>Pick the preset and destination, then confirm.</li></ol>
+<p>If you already have proxies made elsewhere, <strong>Proxy &gt; Attach Proxies</strong> links them to the originals. File names and durations must match.</p>
+<h2>Turning proxies on and off</h2>
+<p>Proxies only show when proxy mode is on. You control it with the <strong>Toggle Proxies</strong> button in the Program Monitor toolbar.</p>
+<p>If it is missing:</p>
+<ol><li>Click the <strong>+</strong> at the bottom right of the monitor to open the button editor.</li><li>Drag the Toggle Proxies button onto the toolbar.</li><li>Click it. The button turns blue when proxies are active.</li></ol>
+<aside class="tip">Tip: check the button before judging image quality. A slightly soft picture in proxy mode is normal.</aside>
+<h2>Export at full quality</h2>
+<p>The classic mistake is exporting a sequence that still reads the proxies. Before exporting:</p>
+<ul><li>turn proxies off with the monitor button;</li><li>in the Export dialog, make sure the option to use proxies is unchecked;</li><li>check the output resolution (3840 × 2160 if you deliver 4K).</li></ul>
+<p>Export a few seconds as a test and look at the resulting file before launching the full render.</p>
+<h2>Pitfalls to avoid</h2>
+<ul><li><strong>Do not move the proxy files</strong> after creating them. Premiere struggles to find them again, and you have to attach them once more.</li><li><strong>Watch your disk space.</strong> A few dozen gigabytes disappear fast on a multi-hour shoot.</li><li><strong>Do not judge heavy effects in proxy mode.</strong> Color work and image cleanup should be checked on the original.</li><li>Before relinking or recreating proxies on a big project, <a href="/en/guides/protect-your-premiere-project/">back it up</a>.</li></ul>
+<h2>What about the rough cut</h2>
+<p>Proxies fix playback, not the length of the rough cut. To cut the silences of an interview or a podcast, Auto-dérush works on the audio of the clips selected in the timeline, so it also works when you edit on proxies.</p>
+<div class="cta"><h2>Do it in one click</h2><p>Auto-dérush cuts the silences from your footage in Premiere, keeps video and mic in sync, and edits multicam podcasts.</p><a class="btn" href="https://monteur7.gumroad.com/l/nuyoi/LANCEMENT?wanted=true">Start your 7-day free trial</a><p class="trial">Then €9 a month, cancel anytime.</p></div>
+<section class="related"><h2>Read next</h2><div class="cards"><a class="card" href="/en/guides/remove-silences-premiere/"><h3>How to remove silences in Premiere: the manual way and the automatic way</h3><p>How to cut the silences out of footage in Premiere: by hand with Add Edit and Ripple Delete, or in one click with Auto-dérush.</p></a><a class="card" href="/en/guides/edit-an-interview-fast/"><h3>How to edit an interview fast in Premiere</h3><p>A 4-step method to go from a raw interview to a clean first cut, by automatically removing silences and hesitations.</p></a><a class="card" href="/en/guides/choose-silence-threshold-db/"><h3>What dB threshold should you use to detect silences?</h3><p>Background noise, voice level, detection threshold: how to set the decibel threshold to cut silences without clipping words.</p></a></div></section>
+</main>
+<footer><div class="wrap">© 2026 Auto-dérush. Premiere is a trademark of Adobe, not affiliated with this product.<br><span class="legal"><a href="/en/legal-notice/">Legal notice</a> · <a href="/en/terms/">Subscription and usage terms</a></span></div></footer>
+</body>
+</html>

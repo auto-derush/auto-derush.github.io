@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Premiere Not Detecting Pauses (26.2 to 27.0): What to Do | Auto-dérush</title>
+<meta name="description" content="Premiere 26.2 to 27.0 misses pauses in Text-Based Editing. Adobe has confirmed the issue: here are four ways around it until the fix arrives.">
+<link rel="canonical" href="https://auto-derush.github.io/en/guides/premiere-not-detecting-pauses-fix/">
+<link rel="alternate" hreflang="fr" href="https://auto-derush.github.io/guides/premiere-ne-detecte-plus-les-pauses/">
+<link rel="alternate" hreflang="en" href="https://auto-derush.github.io/en/guides/premiere-not-detecting-pauses-fix/">
+<link rel="alternate" hreflang="x-default" href="https://auto-derush.github.io/en/guides/premiere-not-detecting-pauses-fix/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Premiere Not Detecting Pauses (26.2 to 27.0): What to Do | Auto-dérush">
+<meta property="og:description" content="Premiere 26.2 to 27.0 misses pauses in Text-Based Editing. Adobe has confirmed the issue: here are four ways around it until the fix arrives.">
+<meta property="og:url" content="https://auto-derush.github.io/en/guides/premiere-not-detecting-pauses-fix/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/guides.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Premiere Not Detecting Pauses (26.2 to 27.0): What to Do","description":"Premiere 26.2 to 27.0 misses pauses in Text-Based Editing. Adobe has confirmed the issue: here are four ways around it until the fix arrives.","inLanguage":"en","author":{"@type":"Organization","name":"Auto-dérush","url":"https://auto-derush.github.io"},"datePublished":"2026-12-28","mainEntityOfPage":"https://auto-derush.github.io/en/guides/premiere-not-detecting-pauses-fix/"}</script>
+<script data-goatcounter="https://autoderush.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="wrap"><header>
+  <a class="logo" href="/?lang=en">Auto-<span>dérush</span></a>
+  <nav><a href="/en/guides/">Guides</a><a class="lang" href="/guides/premiere-ne-detecte-plus-les-pauses/">Français</a><a class="btn small" href="https://monteur7.gumroad.com/l/nuyoi/LANCEMENT?wanted=true">Try it</a></nav>
+</header></div>
+<main class="wrap article">
+<a class="back" href="/en/guides/">← All guides</a>
+<h1>Premiere Not Detecting Pauses (26.2 to 27.0): What to Do</h1>
+<p class="meta">2 min read</p>
+<p class="intro">You ask Premiere to delete pauses and half the silences are still there? Adobe knows about it. Here is what works in the meantime.</p>
+<h2>What is going on</h2>
+<p>Since version 26.2, many editors have seen the same thing in Text-Based Editing: the pause filter finds fewer pauses than before, or leaves silence on both sides of the cuts. It is not a settings mistake. Adobe has published <a href="https://community.adobe.com/bug-reports-728/known-issue-inaccuracies-in-pause-and-filler-filtering-and-language-detection-in-premiere-26-2-26-5-27-0-1629693">a known issue</a> about it, which names versions 26.2 to 26.5 and 27.0.</p>
+<p>On the Adobe forum, <a href="https://community.adobe.com/bug-reports-728/text-based-editing-pause-detection-has-regressed-between-premiere-pro-26-0-2-build-2-and-26-3-1628855">one user counted</a> about 200 pauses in a clip with 26.0.2, and about 40 in the same clip with 26.3.</p>
+<p>As of December 28, 2026, the Adobe page says a fix is in development, with no fixed version announced. Check that page before changing anything, as things may have moved on.</p>
+<h2>Fix 1: re-transcribe with the language set by hand</h2>
+<p>Adobe also reports that automatic language detection can produce a poor transcript. In the Text panel, open the &quot;...&quot; menu, re-transcribe the clip and choose the language yourself.</p>
+<p>The text will be more accurate, but Adobe says this does not fix pause detection.</p>
+<h2>Fix 2: go back to 26.0</h2>
+<p>This is the workaround Adobe gives to get the old detection back:</p>
+<ol><li>Make a copy of your project.</li><li>In the Creative Cloud app, find Premiere, then &quot;Other versions&quot;.</li><li>Install 26.0.</li><li>Re-transcribe the affected clips.</li></ol>
+<aside class="tip">A project saved in a recent version may not open in an older one. Test on a copy, never on a client project in progress.</aside>
+<h2>Fix 3: cut by hand</h2>
+<p>For a short clip, the waveform is enough: cut at the start and end of the silence, then ripple delete. The full method is in the guide on how to <a href="/en/guides/remove-silences-premiere/">remove silences in Premiere</a>.</p>
+<h2>Fix 4: cut by volume, without a transcript</h2>
+<p>Text-Based Editing looks for pauses through the transcript. You can also look for them in the sound itself: anything below a certain volume is silence.</p>
+<p>That is what Auto-dérush, the panel we make, does. It does not use the transcript, so this issue does not affect it:</p>
+<ol><li>Select your clips in the timeline.</li><li>Click &quot;Analyze selection&quot;: it measures background noise and voice, then suggests a threshold.</li><li>Look at the curve: the red areas will be cut.</li><li>Click &quot;Cut silences&quot;. Video and mics stay in sync, and a copy of the sequence is made first.</li></ol>
+<p>The free version handles selections up to 2 minutes, on Windows and Mac.</p>
+<p>Its limit: it cuts silences, not &quot;ums&quot; or flubbed lines. If the voice and the background noise are almost equally loud, no volume-based tool will work miracles. To set it well, see <a href="/en/guides/choose-silence-threshold-db/">how to choose the threshold in dB</a>.</p>
+<h2>Which one should you pick?</h2>
+<ul><li>One clip to finish tonight: by hand, or by volume.</li><li>You mostly edit from the text: 26.0, until the fix arrives.</li><li>You cut interviews or podcasts every week: cutting by volume, which does not depend on your Premiere version.</li></ul>
+<div class="cta"><h2>Do it in one click</h2><p>Auto-dérush cuts the silences from your footage in Premiere, keeps video and mic in sync, and edits multicam podcasts.</p><a class="btn" href="https://monteur7.gumroad.com/l/nuyoi/LANCEMENT?wanted=true">Start your 7-day free trial</a><p class="trial">Then €9 a month, cancel anytime.</p></div>
+<section class="related"><h2>Read next</h2><div class="cards"><a class="card" href="/en/guides/use-proxies-premiere-4k-modest-pc/"><h3>Premiere Proxy Workflow: Edit 4K on a Modest PC Smoothly</h3><p>Create proxies in Premiere to edit 4K smoothly on a modest PC: ingest settings, the Toggle Proxies button, and exporting at full quality.</p></a><a class="card" href="/en/guides/remove-silences-premiere/"><h3>How to remove silences in Premiere: the manual way and the automatic way</h3><p>How to cut the silences out of footage in Premiere: by hand with Add Edit and Ripple Delete, or in one click with Auto-dérush.</p></a><a class="card" href="/en/guides/edit-an-interview-fast/"><h3>How to edit an interview fast in Premiere</h3><p>A 4-step method to go from a raw interview to a clean first cut, by automatically removing silences and hesitations.</p></a></div></section>
+</main>
+<footer><div class="wrap">© 2026 Auto-dérush. Premiere is a trademark of Adobe, not affiliated with this product.<br><span class="legal"><a href="/en/legal-notice/">Legal notice</a> · <a href="/en/terms/">Subscription and usage terms</a></span></div></footer>
+</body>
+</html>

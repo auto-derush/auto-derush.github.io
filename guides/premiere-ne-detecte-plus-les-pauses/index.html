@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Premiere ne détecte plus les pauses (26.2 à 27.0) : que faire | Auto-dérush</title>
+<meta name="description" content="Premiere 26.2 à 27.0 rate des pauses dans le montage par texte. Adobe le reconnaît : voici quatre solutions en attendant la correction.">
+<link rel="canonical" href="https://auto-derush.github.io/guides/premiere-ne-detecte-plus-les-pauses/">
+<link rel="alternate" hreflang="fr" href="https://auto-derush.github.io/guides/premiere-ne-detecte-plus-les-pauses/">
+<link rel="alternate" hreflang="en" href="https://auto-derush.github.io/en/guides/premiere-not-detecting-pauses-fix/">
+<link rel="alternate" hreflang="x-default" href="https://auto-derush.github.io/en/guides/premiere-not-detecting-pauses-fix/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Premiere ne détecte plus les pauses (26.2 à 27.0) : que faire | Auto-dérush">
+<meta property="og:description" content="Premiere 26.2 à 27.0 rate des pauses dans le montage par texte. Adobe le reconnaît : voici quatre solutions en attendant la correction.">
+<meta property="og:url" content="https://auto-derush.github.io/guides/premiere-ne-detecte-plus-les-pauses/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/guides.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Premiere ne détecte plus les pauses (26.2 à 27.0) : que faire","description":"Premiere 26.2 à 27.0 rate des pauses dans le montage par texte. Adobe le reconnaît : voici quatre solutions en attendant la correction.","inLanguage":"fr","author":{"@type":"Organization","name":"Auto-dérush","url":"https://auto-derush.github.io"},"datePublished":"2026-12-28","mainEntityOfPage":"https://auto-derush.github.io/guides/premiere-ne-detecte-plus-les-pauses/"}</script>
+<script data-goatcounter="https://autoderush.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="wrap"><header>
+  <a class="logo" href="/">Auto-<span>dérush</span></a>
+  <nav><a href="/guides/">Guides</a><a class="lang" href="/en/guides/premiere-not-detecting-pauses-fix/">English</a><a class="btn small" href="https://monteur7.gumroad.com/l/nuyoi/LANCEMENT?wanted=true">Essayer</a></nav>
+</header></div>
+<main class="wrap article">
+<a class="back" href="/guides/">← Tous les guides</a>
+<h1>Premiere ne détecte plus les pauses (26.2 à 27.0) : que faire</h1>
+<p class="meta">3 min de lecture</p>
+<p class="intro">Vous cliquez pour supprimer les pauses, et la moitié des silences reste en place ? Le problème est connu d'Adobe. Voici ce qui marche en attendant.</p>
+<h2>Ce qui se passe</h2>
+<p>Depuis la version 26.2, beaucoup de monteurs voient la même chose dans le montage par texte : le filtre des pauses en trouve moins qu'avant, ou laisse du silence de chaque côté des coupes. Ce n'est pas une erreur de réglage. Adobe a publié <a href="https://community.adobe.com/bug-reports-728/known-issue-inaccuracies-in-pause-and-filler-filtering-and-language-detection-in-premiere-26-2-26-5-27-0-1629693">un problème connu</a> à ce sujet, qui cite les versions 26.2 à 26.5 et 27.0.</p>
+<p>Sur le forum d'Adobe, <a href="https://community.adobe.com/bug-reports-728/text-based-editing-pause-detection-has-regressed-between-premiere-pro-26-0-2-build-2-and-26-3-1628855">un utilisateur a compté</a> environ 200 pauses dans un clip avec la 26.0.2, et environ 40 dans le même clip avec la 26.3.</p>
+<p>Au 28 décembre 2026, la page d'Adobe indique que la correction est en développement, sans annoncer de version corrigée. Regardez cette page avant de changer quoi que ce soit : la situation a pu évoluer.</p>
+<h2>Solution 1 : retranscrire en choisissant la langue</h2>
+<p>Adobe signale aussi que la détection automatique de la langue peut donner une mauvaise transcription. Dans le panneau Texte, ouvrez le menu « … », relancez la transcription du clip et choisissez la langue vous-même.</p>
+<p>Le texte sera plus juste, mais Adobe précise que cela ne corrige pas la détection des pauses.</p>
+<h2>Solution 2 : revenir à la 26.0</h2>
+<p>C'est le contournement donné par Adobe pour retrouver l'ancienne détection :</p>
+<ol><li>Faites une copie de votre projet.</li><li>Dans l'application Creative Cloud, cherchez Premiere, puis « Autres versions ».</li><li>Installez la 26.0.</li><li>Retranscrivez les clips concernés.</li></ol>
+<aside class="tip">Un projet enregistré dans une version récente peut ne pas s'ouvrir dans une version plus ancienne. Testez sur une copie, jamais sur le projet d'un client en cours.</aside>
+<h2>Solution 3 : couper à la main</h2>
+<p>Pour un clip court, la forme d'onde suffit : coupez au début et à la fin du silence, puis supprimez avec propagation. La méthode complète est dans le guide pour <a href="/guides/supprimer-les-blancs-premiere/">supprimer les blancs dans Premiere</a>.</p>
+<h2>Solution 4 : couper d'après le volume, sans transcription</h2>
+<p>Le montage par texte cherche les pauses à partir de la transcription. On peut aussi les chercher dans le son lui-même : tout ce qui passe sous un certain volume est un silence.</p>
+<p>C'est ce que fait Auto-dérush, le panneau que nous développons. Il n'utilise pas la transcription, donc ce problème ne le concerne pas :</p>
+<ol><li>Sélectionnez vos clips dans la timeline.</li><li>Cliquez sur « Analyser la sélection » : il mesure le bruit de fond et la voix, puis propose un seuil.</li><li>Regardez la courbe : les zones en rouge seront coupées.</li><li>Cliquez sur « Dérush ». La vidéo et les micros restent synchronisés, et une copie de la séquence est faite avant.</li></ol>
+<p>La version gratuite traite les sélections jusqu'à 2 minutes, sous Windows et sur Mac.</p>
+<p>Sa limite : il coupe les silences, pas les « euh » ni les phrases ratées. Si la voix et le bruit de fond ont presque le même volume, aucun outil basé sur le volume ne fera de miracle. Pour bien régler le seuil, voyez <a href="/guides/choisir-le-seuil-en-db/">comment choisir le seuil en dB</a>.</p>
+<h2>Que choisir ?</h2>
+<ul><li>Un seul clip à finir ce soir : à la main, ou d'après le volume.</li><li>Vous montez surtout à partir du texte : la 26.0, en attendant la correction.</li><li>Vous coupez des interviews ou des podcasts chaque semaine : une coupe d'après le volume, qui ne dépend pas de la version de Premiere.</li></ul>
+<div class="cta"><h2>Faites-le en un clic</h2><p>Auto-dérush coupe les blancs de vos rushs dans Premiere, garde la vidéo et le micro synchronisés et monte vos podcasts multicam.</p><a class="btn" href="https://monteur7.gumroad.com/l/nuyoi/LANCEMENT?wanted=true">Essai gratuit de 7 jours</a><p class="trial">Puis 9 € par mois, sans engagement.</p></div>
+<section class="related"><h2>À lire aussi</h2><div class="cards"><a class="card" href="/guides/utiliser-proxys-premiere-4k-pc-modeste/"><h3>Proxy Premiere : monter de la 4K sur un PC modeste (méthode)</h3><p>Créez des proxys dans Premiere pour monter de la 4K fluide sur un PC modeste : réglages d'ingestion, activation, export en pleine qualité.</p></a><a class="card" href="/guides/supprimer-les-blancs-premiere/"><h3>Supprimer les blancs dans Premiere : la méthode manuelle et la méthode automatique</h3><p>Comment couper les silences d'un rush dans Premiere : à la main avec le cutter et la suppression avec propagation, ou en un clic avec Auto-dérush.</p></a><a class="card" href="/guides/derusher-une-interview-rapidement/"><h3>Dérusher une interview rapidement dans Premiere</h3><p>Une méthode en 4 étapes pour passer d'une interview brute à un premier montage propre, en coupant automatiquement les silences et les hésitations.</p></a></div></section>
+</main>
+<footer><div class="wrap">© 2026 Auto-dérush. Premiere est une marque d'Adobe, sans lien avec ce produit.<br><span class="legal"><a href="/mentions-legales/">Mentions légales</a> · <a href="/cgv/">Conditions d'abonnement et d'utilisation</a></span></div></footer>
+</body>
+</html>

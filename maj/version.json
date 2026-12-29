@@ -1,9 +1,9 @@
 {
- "version": "1.4.0",
- "zip": "https://auto-derush.github.io/maj/AutoDerush-1.4.0.zip",
- "sha256": "6a166007fa94ad93058e84dd70e48c05ce03285209369cb9d66f17176ef1f489",
+ "version": "1.4.1",
+ "zip": "https://github.com/auto-derush/auto-derush.github.io/releases/download/invites/AutoDerush-maj-1.4.1.zip",
+ "sha256": "3d4ffd533596e7e70d6d82c4c4501aeb1e694532573f8fc42e64dedd606776a8",
  "notes": {
-  "fr": "Nouveau : montage multicam automatique (caméra de celui qui parle, plans de réaction, pas de jump cut).",
-  "en": "New: automatic multicam editing (camera follows whoever speaks, reaction shots, no jump cuts)."
+  "fr": "Textes mis à jour : Premiere (nouveau nom d’Adobe Premiere Pro).",
+  "en": "Text update: Premiere (Adobe’s new name for Premiere Pro)."
  }
 }
